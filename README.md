@@ -20,7 +20,7 @@ A modern mobile application built with React Native and Expo that provides real-
 - **Wallet Integration**: Seamless wallet connection and management
 - **Real-time Analytics**: Live market data and trading insights
 - **Portfolio Management**: Track and manage Token-2022 assets
-- **Airdrop Support**: Easy SOL airdrop requests for testing
+- **Airdrop Support**: Easy SOL  airdrop requests for testing
 
 ## 🏗️ Project Structure
 
@@ -290,3 +290,4 @@ This is the official Solana Token-2022 program that provides advanced token feat
 ---
 
 **Note**: This is a demonstration app for Token-2022 analytics and trading. Always test thoroughly on devnet before using on mainnet.
+
